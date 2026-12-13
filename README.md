@@ -1,5 +1,9 @@
 # AI-Based Credit Scoring and Risk Prediction System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://codealphacreditscoringmodel-hdvpquhfnaavlnkazykrqz.streamlit.app/)
+
+**Live Application:** [Open CreditLens AI on Streamlit Cloud](https://codealphacreditscoringmodel-hdvpquhfnaavlnkazykrqz.streamlit.app/)
+
 ## Project Overview
 
 The **AI-Based Credit Scoring and Risk Prediction System** is a Machine Learning project designed to predict the creditworthiness of loan applicants based on their financial and personal information.
@@ -79,6 +83,8 @@ Logistic Regression achieved higher test accuracy, recall, F1-score and ROC-AUC 
 Therefore, Logistic Regression showed better overall performance on this test dataset. These results are experimental and do not establish that the model is suitable for real-world lending decisions.
 
 ## Streamlit Web Application
+
+**Live Deployed App:** https://codealphacreditscoringmodel-hdvpquhfnaavlnkazykrqz.streamlit.app/
 
 The project includes an interactive Streamlit application that allows users to:
 
